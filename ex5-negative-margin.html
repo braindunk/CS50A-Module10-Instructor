@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS Box Model</title>
+        <style>
+            /* 
+                * { box-sizing:border-box; }
+            */
+            
+            .box {
+                width: 415px;
+                height: 200px;
+                /* margin: 15px 45px 10px 55px; */
+                margin-top: 15px;
+                margin-right: 45px;
+                margin-bottom: -210px;
+                margin-left: 55px;
+                padding: 20px;
+                border-width: 10px;
+                border-style: solid;
+                border-color: red;
+            
+                /* border-style and border-color must
+                   be set for border-width to apply */
+            }
+        </style>
+    </head>
+    <body>
+        <div class="box">
+            I am a simple block.
+        </div>
+        
+        <h2>negative margins</h2>
+        <p>Normal Paragraph</p>
+        <p style="margin-top:-10px;">Negative Margins Paragraph</p>
+        
+        <h2>box-sizing</h2>
+        <div style="width:300px;
+            padding:20px;
+            box-sizing:border-box;">
+            I am a width-controlled box.
+        </div>
+    </body>
+</html>

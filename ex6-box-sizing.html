@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>box-sizing CSS Property Behavior</title>
+        <style>
+            /* the next commented-out rule causes ALL elements to have their width + height 
+               calculated by the outer dimensions of the border outside padding outside content
+            * {
+              box-sizing:border-box; 
+            }
+            */
+            p {
+                padding:20px;
+                border:2px solid green;
+                margin:15px;
+                background-color:pink;
+                width:50%;
+                height:200px;
+            }
+            .contentbox p {
+                box-sizing:content-box; /* this is the default value */
+                
+            }
+            .borderbox p {
+                box-sizing:border-box;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>box-sizing CSS Examples</h1>
+        <div class="contentbox">
+            <h2>box-sizing: content-box;</h2>
+            <p>I am a paragraph with box-sizing property set to content-box (default value).</p>
+        </div>
+        <div class="borderbox">
+            <h2>box-sizing: border-box;</h2>
+            <p>
+              I am a paragraph with box-sizing property set to border-box.<br>
+              I have the same width, padding, border and margin values as the other.
+            </p>
+        </div>
+    </body>
+</html>

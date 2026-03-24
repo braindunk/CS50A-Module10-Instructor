@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>CSS3 Browser-Specific Example: Mozilla Orientation</title>
+  <style>
+    .class1 {
+      -moz-orient: horizontal;
+    }
+
+    .class2 {
+      -moz-orient: vertical;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>-moz-orient property</h1>
+  <p>The CSS property <em>-moz-orient</em> is supported only by Firefox.</p>
+  <p>Bookmark and use the compliance reference CanIUse: <a href="https://caniuse.com"
+      target="_blank">https://caniuse.com</a>, where you can look up
+    specific HTML, CSS, and other browser capabilities by browser and version.</p>
+  <h2>Example</h2>
+  <p>The following progress meter is horizontal (the default):</p>
+  <progress class="class1" max="100" value="75"></progress>
+
+  <p>The following progress meter is vertical:</p>
+  <progress class="class2" max="100" value="75"></progress>
+  <p><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/-moz-orient" target="_blank">MDN: -moz-orient CSS</a>
+</body>
+
+</html>

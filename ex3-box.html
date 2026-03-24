@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>CSS Box Model</title>
+        <style>
+            html {
+                height:100%;
+            }
+            body {
+                
+                background-image:url(pattern.jpg);
+                background-repeat:repeat-y;
+            }
+            .special {
+                display:block;
+                width:100px;
+                height:50px;
+                background-color:red;
+                padding:10px;
+                border-width:3px;
+                border-style:dashed;
+                border-color:orange;
+                border-radius:20px;
+                margin:20px;
+                overflow:hidden;
+                -webkit-box-shadow: -16px -15px 57px -14px rgba(22,199,161,1);
+                -moz-box-shadow: -16px -15px 57px -14px rgba(22,199,161,1);
+                box-shadow: -16px -15px 57px -14px rgba(22,199,161,1);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="special">
+            <p>This is a box.
+            This is a box.
+            This is a box.</p>
+        </div>
+    </body>
+</html>

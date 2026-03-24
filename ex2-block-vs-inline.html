@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CSS display Property</title>
+    <style>
+        .myblocks p {
+            display: block;
+            /* display prop above unnecessary because paragraph are block by default */
+            margin: 2px;
+            padding: 9px;
+            border-width: 9px;
+            border-style: double;
+            border-color: orange;
+        }
+
+        .myinlines p {
+            display: inline;
+            /*
+            3 box model properties come consolidated for all 4 sides,
+            or discrete for each side...
+            padding
+            border
+            margin
+            
+            each of these has four side: -top, -bottom, -left, -right
+            */
+            padding-top:10px;
+            padding-right:20px;
+            padding-bottom:8px;
+            padding-left:4px;
+            /* so there are "sided" box properties, and a way to write all 4 sides in one */
+            /* in 4-value form it starts @ top, goes clockwise to right, bottom, left */
+            padding: 10px 20px 8px 4px;
+            
+            /* consolidated border: width style color */
+            border: 2px dotted green;
+            /*
+            border-width: 2px;
+            border-style: dotted;
+            border-color: green;
+            */
+            border-top-width: 1px;
+            border-right-width: 4px;
+            border-bottom-width:10px;
+            border-left-width:30px;
+            
+        }
+    </style>
+</head>
+
+<body>
+    <h1>display CSS Property</h1>
+    <p>Two typical values for display that each HTML may have as its default.
+        <br><em>block</em> always 100% wide
+        <br><em>inline</em> width sized to fit content box
+    </p>
+    <div class="myblocks">
+        <h2>block</h2>
+        <p>I am a block</p>
+        <p>I am a block</p>
+        <p>I am a block</p>
+    </div>
+    <div class="myinlines">
+        <h2>inline</h2>
+        <p>Make me inline</p>
+        <p>Make me inline</p>
+        <p>Make me inline</p>
+        <p>Make me inline</p>
+    </div>
+</body>
+
+</html>

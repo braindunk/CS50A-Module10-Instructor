@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>border-radius CSS Property</title>
+        <style>
+            p {
+                border-radius:20px;
+                border:2px solid red;
+                background-color:yellow;
+                padding:20px;
+                margin:10px;
+                width:50%;
+                height:200px;
+            }
+            #odd {
+                border-top-left-radius:30px;
+                border-top-right-radius:10px;
+                border-bottom-left-radius:40px;
+                border-bottom-right-radius:50px;
+            }
+            #ellipse {
+                border-radius:50%;
+                width:200px;
+                height:200px;
+                text-align:center;
+                line-height:200px;
+                box-shadow: 13px 32px 60px 5px rgba(176,41,176,1);
+            }
+        </style>
+    </head>
+    <body>
+        <h1>border-radius Property</h1>
+        <p>I am a rounded rectangle.</p>
+        <p id="odd">I am a rounded rectangle.</p>
+        <p id="ellipse">I am a rounded rectangle.</p>
+    </body>
+</html>
